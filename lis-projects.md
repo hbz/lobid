@@ -1,6 +1,6 @@
 # LIS-Projekte
 
-Hier pflegt die [Gruppe Offene Infrastruktur des hbz](https://www.hbz-nrw.de/produkte/linked-open-data) eine Liste von möglichen Projekten, die sich für ein Praxisprojekt oder eine Masterarbeit in einem Studium der Bibliotheks- und Informationswissenschaften oder vergleichbarer Studiengänge eignen (z.B. MALIS an der TH Köln oder Informationsverarbeitung an der Uni Köln).
+Hier pflegt die [Gruppe Metadateninfrastruktur des hbz](https://lobid.org/team) eine Liste von möglichen Projekten, die sich für ein Praxisprojekt oder eine Masterarbeit in einem Studium der Bibliotheks- und Informationswissenschaften oder vergleichbarer Studiengänge eignen (z.B. MALIS an der TH Köln oder Informationsverarbeitung an der Uni Köln).
 
 ## Erstellung einer offenen Klassifikation im Bereich Library and Information Science (LIS)
 

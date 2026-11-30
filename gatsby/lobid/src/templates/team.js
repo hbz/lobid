@@ -16,7 +16,7 @@ export default ({ data, location, pageContext }) => {
     }
     lang={pageContext.lang}
     contactName={pageContext.lang==="de"?"Kontakt":"Contact"}
-    title={pageContext.lang==="de"?"Offene Infrastruktur":"Open Infrastructure"}
+    title={pageContext.lang==="de"?"Metadateninfrastruktur":"Metadateninfrastruktur"}
     publications={pageContext.lang==="de"?"Publikationen":"Publications"}
     publicationsCurrent={pageContext.lang==="de"?"Aktuelle Publikationen":"Recent publications"}
     publicationsDetails={pageContext.lang==="de"?"Präsentationen und sonstige Veröffentlichungen":"Presentations and other publications"}
