@@ -21,8 +21,8 @@
   "maintainer": {
     "id": "http://lobid.org/team#!",
     "name": {
-      "de": "Offene Infrastruktur",
-      "en": "Open Infrastructure"
+      "de": "Metadateninfrastruktur",
+      "en": "Metadata Infrastructure"
     },
     "type": "Organization"
   },
